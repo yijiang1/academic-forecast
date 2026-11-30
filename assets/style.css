@@ -567,7 +567,7 @@ button, .floor, .win { touch-action: manipulation; }
 /* Tables read as stacked cards on phones */
 .tcards { display: none; }
 @media (max-width: 560px) {
-  table.stack { display: none; }
+  table.t-stack { display: none; }
   .table-wrap { overflow: visible; }
   .tcards { display: block; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); font-family: var(--font-ui); font-size: 0.9rem; line-height: 1.45; }
   .tcards > li { margin: 0; padding: 14px 0 12px; border-bottom: 1px solid var(--rule); }
