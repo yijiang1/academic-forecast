@@ -13,6 +13,7 @@ index.html        home: short answers, abstract, main findings, links to each pa
 findings.html     findings with charts and tables
 roles.html        who is exposed, role by role
 forecast.html     forecast, assumptions and timeline (low confidence)
+campus-ai.html    tracker of official AI tools that universities give students and staff
 careers.html      implications and alternative paths
 newjobs.html      jobs and sectors growing because of AI
 studies.html      index of our four original studies
@@ -69,7 +70,7 @@ The same folder works on Netlify or Cloudflare Pages: create a new site and uplo
 ## Updating the content
 
 - Each page is its own HTML file with the same top menu and footer. If you add or rename a page, update the menu in every file.
-- The top menu has Home and four groups: Evidence (Findings, Who is exposed, Forecast), Careers (Careers, New jobs), Our studies (the studies overview and the four study pages) and About (Methods, Sources). On wide screens each group is a drop-down; on phones the whole menu sits behind one Menu button.
+- The top menu has Home and four groups: Evidence (Findings, Who is exposed, Forecast, AI on campus), Careers (Careers, New jobs), Our studies (the studies overview and the four study pages) and About (Methods, Sources). On wide screens each group is a drop-down; on phones the whole menu sits behind one Menu button.
 - The home page tower is interactive: each window opens a blackboard with that section's key points. Without JavaScript the windows are plain links to the pages.
 - Study charts are inline SVG. To update one, rerun that study's script in `code/` and edit the numbers in the page to match.
 - Citation numbers link to `sources.html#r1`, `sources.html#r2` and so on.
