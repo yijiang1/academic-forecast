@@ -1,0 +1,71 @@
+term,field,works
+self-driving laboratory,Materials Science,143
+self-driving laboratory,Computer Science,24
+self-driving laboratory,Engineering,24
+self-driving laboratory,Decision Sciences,19
+self-driving laboratory,Social Sciences,12
+self-driving laboratory,Chemistry,11
+self-driving laboratory,Chemical Engineering,9
+self-driving laboratory,"Biochemistry, Genetics and Molecular Biology",7
+self-driving laboratory,"Business, Management and Accounting",6
+self-driving laboratory,Environmental Science,5
+self-driving laboratory,"Pharmacology, Toxicology and Pharmaceutics",5
+self-driving laboratory,Psychology,5
+self-driving laboratory,Medicine,3
+self-driving laboratory,Energy,2
+self-driving laboratory,Physics and Astronomy,1
+autonomous laboratory,Materials Science,84
+autonomous laboratory,Computer Science,12
+autonomous laboratory,Engineering,7
+autonomous laboratory,Decision Sciences,6
+autonomous laboratory,"Pharmacology, Toxicology and Pharmaceutics",4
+autonomous laboratory,"Biochemistry, Genetics and Molecular Biology",3
+autonomous laboratory,Energy,3
+autonomous laboratory,Social Sciences,3
+autonomous laboratory,Agricultural and Biological Sciences,2
+autonomous laboratory,Environmental Science,2
+autonomous laboratory,Health Professions,2
+autonomous laboratory,Arts and Humanities,1
+autonomous laboratory,Chemical Engineering,1
+autonomous laboratory,Earth and Planetary Sciences,1
+autonomous laboratory,Medicine,1
+autonomous laboratory,Physics and Astronomy,1
+autonomous experimentation,Materials Science,117
+autonomous experimentation,Computer Science,16
+autonomous experimentation,Engineering,11
+autonomous experimentation,Decision Sciences,10
+autonomous experimentation,"Biochemistry, Genetics and Molecular Biology",7
+autonomous experimentation,Physics and Astronomy,7
+autonomous experimentation,Chemistry,3
+autonomous experimentation,Energy,3
+autonomous experimentation,Social Sciences,3
+autonomous experimentation,Arts and Humanities,2
+autonomous experimentation,Medicine,2
+autonomous experimentation,Agricultural and Biological Sciences,1
+autonomous experimentation,"Business, Management and Accounting",1
+autonomous experimentation,Chemical Engineering,1
+autonomous experimentation,Mathematics,1
+autonomous experimentation,Neuroscience,1
+laboratory automation,Health Professions,152
+laboratory automation,Engineering,149
+laboratory automation,"Biochemistry, Genetics and Molecular Biology",69
+laboratory automation,Medicine,63
+laboratory automation,Materials Science,36
+laboratory automation,Computer Science,34
+laboratory automation,Decision Sciences,28
+laboratory automation,Social Sciences,24
+laboratory automation,Chemistry,20
+laboratory automation,Agricultural and Biological Sciences,9
+laboratory automation,"Pharmacology, Toxicology and Pharmaceutics",9
+laboratory automation,Chemical Engineering,8
+laboratory automation,"Business, Management and Accounting",6
+laboratory automation,Neuroscience,5
+laboratory automation,Environmental Science,4
+laboratory automation,Physics and Astronomy,4
+laboratory automation,Immunology and Microbiology,3
+laboratory automation,Arts and Humanities,2
+laboratory automation,Energy,2
+laboratory automation,Psychology,2
+laboratory automation,Mathematics,1
+laboratory automation,Veterinary,1
+laboratory automation,Dentistry,1

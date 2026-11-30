@@ -1,0 +1,84 @@
+# The Academic Forecast
+
+A research brief on whether, how and when AI is replacing jobs in US academia, for people entering academia, working in it, or weighing a move out. It sets out research questions, data and methods, findings with charts from federal and association datasets, a role-by-role assessment, what the evidence does and does not show, limitations, a labeled low-confidence forecast with its assumptions, a page on implications and alternative careers, a page on jobs and sectors growing with AI, and four original studies with their code and data.
+
+The site is plain HTML and CSS, with no JavaScript. There is no build step and nothing to install.
+
+The `code/` folder holds four Python scripts, one per study. Studies 1 and 4 run from the saved data in `code/data/`; study 1 can re-query OpenAlex with `--fetch`. Study 2 downloads Indeed Hiring Lab files (CC BY 4.0). Study 3 needs IPEDS files from NCES and has not been run. The scripts need Python 3; studies 2 and 3 also need pandas (`pip install pandas`).
+
+## Files
+
+```
+index.html        home: short answers, abstract, main findings, links to each page
+findings.html     findings with charts and tables
+roles.html        who is exposed, role by role
+forecast.html     forecast, assumptions and timeline (low confidence)
+careers.html      implications and alternative paths
+newjobs.html      jobs and sectors growing because of AI
+studies.html      index of our four original studies
+study-*.html      one page per study: method, data, charts, limitations
+code/             analysis scripts for each study, with data snapshots in code/data/
+methods.html      research questions, data and methods, limitations
+sources.html      about this brief and all references
+assets/style.css  styles shared by every page, with light and dark themes
+.nojekyll         tells GitHub Pages to serve the files as they are
+README.md         this file
+```
+
+## Preview it on your computer
+
+Open `index.html` in a browser. Everything works offline except the web fonts, which fall back to system fonts.
+
+Or run a small local server from this folder:
+
+```
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Host it on GitHub Pages
+
+1. Create a new repository on GitHub, for example `academic-forecast`. It can be public or private, but GitHub Pages on a free account needs a public repository.
+2. Upload everything in this folder to the repository's main branch, keeping the folder structure: the `assets` folder, the `code` folder and the `code/data` folder inside it. The study pages link to the scripts and data files, so those links break if `code` is left out. You can drag them into the "Add file > Upload files" page on GitHub, or use git:
+
+   ```
+   git init
+   git add .
+   git commit -m "First version of The Academic Forecast"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/academic-forecast.git
+   git push -u origin main
+   ```
+
+3. In the repository, open Settings > Pages.
+4. Under "Build and deployment", set Source to "Deploy from a branch", choose `main` and `/ (root)`, and save.
+5. After a minute or two, the site is live at `https://YOUR-USERNAME.github.io/academic-forecast/`.
+6. Check it: open the home page, click every item in the top menu, open each of the four study pages from Studies, and click a script link on one of them.
+
+`.nojekyll` is a hidden file, so a drag-and-drop upload may skip it. The site works without it; it only stops GitHub from processing the files first. The git commands above include it.
+
+### Use your own domain (optional)
+
+Buy a domain from any registrar, then in Settings > Pages enter it under "Custom domain" and follow GitHub's instructions for the DNS records. Tick "Enforce HTTPS" once it is available.
+
+## Other free hosts
+
+The same folder works on Netlify or Cloudflare Pages: create a new site and upload or connect the folder. No build command is needed, and the publish directory is the folder itself.
+
+## Updating the content
+
+- Each page is its own HTML file with the same top menu and footer. If you add or rename a page, update the menu in every file.
+- The top menu has Home and four groups: Evidence (Findings, Who is exposed, Forecast), Careers (Careers, New jobs), Our studies (the studies overview and the four study pages) and About (Methods, Sources). On wide screens each group is a drop-down; on phones the whole menu sits behind one Menu button.
+- The home page tower is interactive: each window opens a blackboard with that section's key points. Without JavaScript the windows are plain links to the pages.
+- Study charts are inline SVG. To update one, rerun that study's script in `code/` and edit the numbers in the page to match.
+- Citation numbers link to `sources.html#r1`, `sources.html#r2` and so on.
+- Bar charts are HTML rows; a bar's length is its `width` percentage, so update the width along with the number.
+- The faculty line chart is an inline SVG on `findings.html`.
+- Colors and fonts are the variables at the top of `assets/style.css`.
+
+Figures were last checked on 27 November 2026, and the study data were fetched on 28 November 2026. Labor and funding data change quickly, so recheck the linked sources before each update and change the "sources checked" date in the footer and on the Sources page.
+
+## Note
+
+This is an independent research brief. The role ratings and forecast are the authors' judgment. Figures are US-focused. Nothing here is financial or legal advice.
