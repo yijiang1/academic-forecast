@@ -1,0 +1,19 @@
+series,year,value,unit,source
+ICLR reviewed papers,2018,972,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2019,1565,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2020,2560,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2021,2978,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2022,3375,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2023,4833,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2024,6954,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2025,11423,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2026,18791,papers,Arbuzov et al. arXiv:2611.40199
+ICLR reviewed papers,2027,40458,papers,"Arbuzov et al. arXiv:2611.40199, reviews posted by 6 Nov 2026"
+ICLR reviews per paper,2023,3.75,reviews,Arbuzov et al. arXiv:2611.40199
+ICLR reviews per paper,2024,3.86,reviews,Arbuzov et al. arXiv:2611.40199
+ICLR reviews per paper,2025,4.05,reviews,Arbuzov et al. arXiv:2611.40199
+ICLR reviews per paper,2026,3.90,reviews,Arbuzov et al. arXiv:2611.40199
+ICLR reviews per paper,2027,3.09,reviews,"Arbuzov et al. arXiv:2611.40199, as of 6 Nov 2026"
+Reviewer invitations accepted (ScholarOne),2018,43,percent,"Silverchair 2026 Future of Peer Review report, via NISO Jun 2026"
+Reviewer invitations accepted (ScholarOne),2024,22,percent,"Silverchair 2026 Future of Peer Review report, via NISO Jun 2026"
+NeurIPS main-track valid submissions,2026,30709,papers,"NeurIPS blog, 4 Dec 2026"

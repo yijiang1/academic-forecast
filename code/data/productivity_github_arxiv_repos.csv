@@ -1,0 +1,13 @@
+year,repos_with_arxiv_in_readme,all_new_repos,window,query
+2015,1085,4637991,Jan 1 to Nov 30,"GitHub repository search, 'arxiv.org in:readme created:YYYY-01-01..YYYY-11-30' and 'created:YYYY-01-01..YYYY-11-30', run 2026-12-08"
+2016,2126,6897484,Jan 1 to Nov 30,same
+2017,4256,9638555,Jan 1 to Nov 30,same
+2018,7051,12051161,Jan 1 to Nov 30,same
+2019,9630,14201313,Jan 1 to Nov 30,same
+2020,12496,19312981,Jan 1 to Nov 30,same
+2021,13649,25248441,Jan 1 to Nov 30,same
+2022,14763,30604226,Jan 1 to Nov 30,same
+2023,19600,34883429,Jan 1 to Nov 30,same
+2024,23052,39400814,Jan 1 to Nov 30,same
+2025,37745,52574561,Jan 1 to Nov 30,same
+2026,85191,89492886,Jan 1 to Nov 30,same

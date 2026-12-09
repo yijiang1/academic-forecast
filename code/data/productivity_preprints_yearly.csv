@@ -1,0 +1,21 @@
+server,year,new_papers,note,source
+biorxiv,2015,1774,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2016,4718,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2017,11339,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2018,20778,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2019,29179,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2020,38717,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2021,36866,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2022,35750,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2023,39155,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2024,43632,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2025,49318,,api.biorxiv.org/sum/y read 2026-12-08
+biorxiv,2026,52136,partial: 1 Jan to about 8 Dec 2026,api.biorxiv.org/sum/y read 2026-12-08
+medrxiv,2019,913,launched June 2019,api.medrxiv.org/sum/y read 2026-12-08
+medrxiv,2020,14070,,api.medrxiv.org/sum/y read 2026-12-08
+medrxiv,2021,12739,,api.medrxiv.org/sum/y read 2026-12-08
+medrxiv,2022,10528,,api.medrxiv.org/sum/y read 2026-12-08
+medrxiv,2023,11049,,api.medrxiv.org/sum/y read 2026-12-08
+medrxiv,2024,12867,,api.medrxiv.org/sum/y read 2026-12-08
+medrxiv,2025,15027,,api.medrxiv.org/sum/y read 2026-12-08
+medrxiv,2026,16583,partial: 1 Jan to about 8 Dec 2026,api.medrxiv.org/sum/y read 2026-12-08
