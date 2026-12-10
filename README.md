@@ -79,6 +79,7 @@ The same folder works on Netlify or Cloudflare Pages: create a new site and uplo
 - Citation numbers link to `sources.html#r1`, `sources.html#r2` and so on.
 - Bar charts are HTML rows; a bar's length is its `width` percentage, so update the width along with the number.
 - The faculty line chart is an inline SVG on `findings.html`.
+- Each line chart (`svg.linechart`) has a phone copy right after it (`class="... lc-ph"`, 400 units wide, larger labels) that shows at 560px and below; the desktop copy has `lc-desk`. When you change a line chart, change its phone copy too.
 - Trend and forecast charts (figures with `class="trend-fig"`) are drawn from `code/trends/results.json`. Rerun `fit.py` with new data and redraw them; the method and a results table are on `methods.html#trends`.
 - Colors and fonts are the variables at the top of `assets/style.css`.
 

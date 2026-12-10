@@ -639,3 +639,13 @@ button, .floor, .win { touch-action: manipulation; }
   .rail a:hover { color: var(--accent); text-decoration: underline; }
   .linechart { max-height: 520px; }
 }
+
+/* Phones: each line chart has a phone copy (.lc-ph) drawn for a narrow screen, with larger labels.
+   Long file names in code wrap, and the small labels in table cards and the menu are a little larger. */
+.linechart.lc-ph { display: none; }
+main code { overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .linechart.lc-desk { display: none; }
+  .linechart.lc-ph { display: block; min-width: 0; }
+  .tcards .tc-k, .tcards dt, .np-g p { font-size: 0.7rem; }
+}
