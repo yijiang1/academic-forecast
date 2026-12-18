@@ -1,10 +1,10 @@
 # The Academic Forecast
 
-A research brief on whether, how and when AI is replacing jobs in US academia, for people entering academia, working in it, or weighing a move out. It sets out research questions, data and methods, findings with charts from federal and association datasets, a role-by-role assessment, what the evidence does and does not show, limitations, a labeled low-confidence forecast with its assumptions, a page on implications and alternative careers, a page on jobs and sectors growing with AI, six original studies with their code and data, and trend charts with statistical forecasts.
+A research brief on whether, how and when AI is replacing jobs in US academia, for people entering academia, working in it, or weighing a move out. It sets out research questions, data and methods, findings with charts from federal and association datasets, a role-by-role assessment, what the evidence does and does not show, limitations, three tested high-confidence forecasts with charts, a confidence rating for every forecast on the site, a labeled low-confidence forecast for AI with its assumptions, a page on implications and alternative careers, a page on jobs and sectors growing with AI, six original studies with their code and data, and trend charts with statistical forecasts.
 
 The site is plain HTML and CSS, with no JavaScript. There is no build step and nothing to install.
 
-The `code/` folder holds one Python script per study. Studies 1 and 4 run from the saved data in `code/data/`; study 1 can re-query OpenAlex with `--fetch`. Study 2 downloads Indeed Hiring Lab files (CC BY 4.0). Study 3 needs IPEDS files from NCES and has not been run. Study 5 (`study5_retractions.py`) reads the Retraction Watch data from Crossref's GitLab, or its saved outputs in `code/data/retractions_cg_*.csv`. Study 6 (`productivity_signals.py`) runs from `code/data/productivity_*.csv`. `code/trends/fit.py` fits and forecasts the trend charts on the Findings and study pages from `code/trends/series.json`, writing `results.json`; it also fits arXiv and NeurIPS, which are charted on the Study 6 page instead. The scripts need Python 3; studies 2 and 3 also need pandas (`pip install pandas`), and studies 5 and 6 and the trend fits need numpy and scipy.
+The `code/` folder holds one Python script per study. Studies 1 and 4 run from the saved data in `code/data/`; study 1 can re-query OpenAlex with `--fetch`. Study 2 downloads Indeed Hiring Lab files (CC BY 4.0). Study 3 needs IPEDS files from NCES and has not been run. Study 5 (`study5_retractions.py`) reads the Retraction Watch data from Crossref's GitLab, or its saved outputs in `code/data/retractions_cg_*.csv`. Study 6 (`productivity_signals.py`) runs from `code/data/productivity_*.csv`. `code/high_confidence.py` fits and tests the three high-confidence forecasts on the Forecast page from `code/data/sed_doctorates_1958_2024.csv`, `tenure_nces_316_80.csv`, `hs_graduates_nces_219_10.csv` and `births_us_1960_2025.csv`, writing `code/data/hc_*`. `code/trends/fit.py` fits and forecasts the trend charts on the Findings and study pages from `code/trends/series.json`, writing `results.json`; it also fits arXiv and NeurIPS, which are charted on the Study 6 page instead. The scripts need Python 3; studies 2 and 3 also need pandas (`pip install pandas`), and studies 5 and 6 and the trend fits need numpy and scipy.
 
 ## Files
 
@@ -12,7 +12,7 @@ The `code/` folder holds one Python script per study. Studies 1 and 4 run from t
 index.html        home: short answers, abstract, main findings, links to each page
 findings.html     findings with charts and tables
 roles.html        who is exposed, role by role
-forecast.html     forecast, assumptions and timeline (low confidence)
+forecast.html     high-confidence forecasts (PhDs, tenure share, high school graduates), scorecard, AI timeline (low confidence)
 campus-ai.html    tracker of official AI tools that universities give students and staff
 journals.html     scores journals' and conferences' AI policies, 1 (strict) to 5 (open)
 tenure.html       tenure and faculty job security: the WSJ story's claims checked, tenure share, enrollment, 2026 cuts, state laws, trend to 2035
