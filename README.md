@@ -4,7 +4,7 @@ A research brief on whether, how and when AI is replacing jobs in US academia, f
 
 The site is plain HTML and CSS, with no JavaScript. There is no build step and nothing to install.
 
-The `code/` folder holds one Python script per study. Studies 1 and 4 run from the saved data in `code/data/`; study 1 can re-query OpenAlex with `--fetch`. Study 2 downloads Indeed Hiring Lab files (CC BY 4.0). Study 3 needs IPEDS files from NCES and has not been run. Study 5 (`study5_retractions.py`) reads the Retraction Watch data from Crossref's GitLab, or its saved outputs in `code/data/retractions_cg_*.csv`. Study 6 (`productivity_signals.py`) runs from `code/data/productivity_*.csv`. `code/high_confidence.py` fits and tests the three high-confidence forecasts on the Forecast page from `code/data/sed_doctorates_1958_2024.csv`, `tenure_nces_316_80.csv`, `hs_graduates_nces_219_10.csv` and `births_us_1960_2025.csv`, writing `code/data/hc_*`. `code/trends/fit.py` fits and forecasts the trend charts on the Findings and study pages from `code/trends/series.json`, writing `results.json`; it also fits arXiv and NeurIPS, which are charted on the Study 6 page instead. The scripts need Python 3; studies 2 and 3 also need pandas (`pip install pandas`), and studies 5 and 6 and the trend fits need numpy and scipy.
+The `code/` folder holds one Python script per study. Studies 1 and 4 run from the saved data in `code/data/`; study 1 can re-query OpenAlex with `--fetch`. Study 2 downloads Indeed Hiring Lab files (CC BY 4.0). Study 3 needs IPEDS files from NCES and has not been run. Study 5 (`study5_retractions.py`) reads the Retraction Watch data from Crossref's GitLab, or its saved outputs in `code/data/retractions_cg_*.csv`. Study 6 (`productivity_signals.py`) runs from `code/data/productivity_*.csv`. `code/high_confidence.py` fits and tests the three high-confidence forecasts on the Forecast page from `code/data/sed_doctorates_1958_2024.csv`, `tenure_nces_316_80.csv`, `hs_graduates_nces_219_10.csv` and `births_us_1960_2025.csv`, writing `code/data/hc_*`. `code/build_videos.py` writes the video lists from `code/data/videos.csv`. `code/trends/fit.py` fits and forecasts the trend charts on the Findings and study pages from `code/trends/series.json`, writing `results.json`; it also fits arXiv and NeurIPS, which are charted on the Study 6 page instead. The scripts need Python 3; studies 2 and 3 also need pandas (`pip install pandas`), and studies 5 and 6 and the trend fits need numpy and scipy.
 
 ## Files
 
@@ -18,6 +18,7 @@ journals.html     scores journals' and conferences' AI policies, 1 (strict) to 5
 tenure.html       tenure and faculty job security: the WSJ story's claims checked, tenure share, enrollment, 2026 cuts, state laws, trend to 2035
 careers.html      implications and alternative paths
 newjobs.html      jobs and sectors growing because of AI
+videos.html       job market videos, each checked against documents or data, and the rules for using them
 studies.html      index of our six original studies
 study-*.html      one page per study: method, data, charts, limitations
 retractions.html  study 5: retractions of AI-written papers, with a forecast to 2030
@@ -74,7 +75,7 @@ The same folder works on Netlify or Cloudflare Pages: create a new site and uplo
 ## Updating the content
 
 - Each page is its own HTML file with the same top menu and footer. If you add or rename a page, update the menu in every file.
-- The top menu has Home and five groups: Evidence (Findings, Who is exposed, Forecast, AI on campus, Journal AI policies, Tenure and job security), Careers (Careers, New jobs), Trends (Retracted AI papers, Research productivity: studies 5 and 6), Our studies (the overview of all six studies and the pages for studies 1 to 4) and About (Methods, Sources). On wide screens each group is a drop-down; on phones the whole menu sits behind one Menu button.
+- The top menu has Home and five groups: Evidence (Findings, Who is exposed, Forecast, AI on campus, Journal AI policies, Tenure and job security), Careers (Careers, New jobs, Job market videos), Trends (Retracted AI papers, Research productivity: studies 5 and 6), Our studies (the overview of all six studies and the pages for studies 1 to 4) and About (Methods, Sources). On wide screens each group is a drop-down; on phones the whole menu sits behind one Menu button.
 - The home page tower is interactive: each window opens a blackboard with that section's key points. Without JavaScript the windows are plain links to the pages.
 - Study charts are inline SVG. To update one, rerun that study's script in `code/` and edit the numbers in the page to match.
 - Citation numbers link to `sources.html#r1`, `sources.html#r2` and so on.
@@ -82,6 +83,7 @@ The same folder works on Netlify or Cloudflare Pages: create a new site and uplo
 - The faculty line chart is an inline SVG on `findings.html`.
 - Each line chart (`svg.linechart`) has a phone copy right after it (`class="... lc-ph"`, 400 units wide, larger labels) that shows at 560px and below; the desktop copy has `lc-desk`. When you change a line chart, change its phone copy too.
 - Trend and forecast charts (figures with `class="trend-fig"`) are drawn from `code/trends/results.json`. Rerun `fit.py` with new data and redraw them; the method and a results table are on `methods.html#trends`.
+- Job market videos: add a row to `code/data/videos.csv` and run `python3 code/build_videos.py`. It fills the lists on `videos.html` and `sources.html`, and stops if a link, source number or label is wrong. A video never supplies a number, rating or forecast; add the document or data that confirms a claim to `sources.html` and cite that. Keep each video's id once it is set, because pages link to it.
 - Colors and fonts are the variables at the top of `assets/style.css`.
 
 Figures were last checked on 27 November 2026, and the study data were fetched on 28 November 2026. Labor and funding data change quickly, so recheck the linked sources before each update and change the "sources checked" date in the footer and on the Sources page.

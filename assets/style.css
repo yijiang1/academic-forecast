@@ -649,3 +649,8 @@ main code { overflow-wrap: anywhere; }
   .linechart.lc-ph { display: block; min-width: 0; }
   .tcards .tc-k, .tcards dt, .np-g p { font-size: 0.7rem; }
 }
+
+/* Job market videos: several paragraphs per entry, and V1, V2 numbering on the Sources page. */
+.vids .tl-body p + p { margin-top: 8px; }
+.vids li:target { background: var(--soft); outline: 6px solid var(--soft); }
+.refs.vrefs li::marker { content: "V" counter(list-item) ". "; }
